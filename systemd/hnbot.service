@@ -1,0 +1,17 @@
+[Unit]
+Description=HN News Breaker Bot
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/opt/hnbot
+EnvironmentFile=/opt/hnbot/.env
+ExecStart=/opt/hnbot/venv/bin/python main.py
+Restart=always
+RestartSec=10
+StandardOutput=append:/var/log/hnbot.log
+StandardError=append:/var/log/hnbot.error.log
+
+[Install]
+WantedBy=multi-user.target

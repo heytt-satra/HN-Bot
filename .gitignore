@@ -1,0 +1,15 @@
+.env
+*.db
+*.db-shm
+*.db-wal
+logs/
+data/
+__pycache__/
+*.pyc
+venv/
+.DS_Store
+.idea/
+.vscode/
+test_*.py
+list_models.py
+models_list.txt
